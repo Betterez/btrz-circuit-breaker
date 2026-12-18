@@ -1,6 +1,6 @@
 {
   "name": "btrz-circuit-breaker",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Circuit Breaker wrapper with native Promises",
   "main": "index.js",
   "scripts": {
